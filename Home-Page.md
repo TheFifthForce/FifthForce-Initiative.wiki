@@ -10,4 +10,4 @@ We believe that AI and quantum computing should be viewed not just as tools, but
 - **Tech for Good**: Using technology for education, healthcare, sustainability, and creativity.
 
 ## Get Involved
-Join the conversation, share your insights, and collaborate with others to bring the **Fifth Force** to life. [See our Manifesto](link-to-manifesto-page) for more information.
+Join the conversation, share your insights, and collaborate with others to bring the **Fifth Force** to life. [See our Manifesto](https://github.com/TheFifthForce/FifthForce-Initiative/wiki/Manifesto) for more information.
